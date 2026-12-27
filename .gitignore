@@ -1,0 +1,50 @@
+﻿# Android / Gradle / IDE
+.gradle/
+build/
+*/build/
+build-host/
+build-host-tests/
+.cxx/
+.externalNativeBuild/
+.kotlin/
+.idea/
+*.iml
+local.properties
+*.hprof
+captures/
+
+# Binaries, native libs, and model weights
+*.apk
+*.aab
+*.so
+*.gguf
+*.bin
+*.exe
+*.dll
+*.pdb
+*.obj
+*.lib
+*.a
+*.o
+obj/
+libs/**/*.so
+gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# CMake
+cmake-build*/
+out/
+
+# Logs, captures, and machine-local docs
+*.log
+*.png
+/*.xml
+PROTOCOLS.md
+RESEARCH_REPORT.md
+
+# Third-party llama.cpp checkout (reproduced via upstream commit + patches/llama_cpp_notedream.patch)
+engine/src/main/cpp/third_party/llama.cpp/
+
+# OS
+.DS_Store
+Thumbs.db
